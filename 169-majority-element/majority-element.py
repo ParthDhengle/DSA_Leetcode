@@ -8,5 +8,4 @@ class Solution:
             mp[num]+=1
             if mp[num]>n/2:
                 return num
-        print(mp)
             
