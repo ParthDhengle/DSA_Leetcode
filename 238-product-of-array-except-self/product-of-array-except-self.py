@@ -7,12 +7,10 @@ class Solution:
         pref[0]=nums[0]
         for i in range(1,n):
             pref[i]=pref[i-1]*nums[i]
-        print(pref)
         
         suf[n-1]=nums[n-1]
         for i in range(n-2,-1,-1):
             suf[i]=suf[i+1]*nums[i]
-        print(suf)
 
         ans[0]=suf[1]
         ans[n-1]=pref[n-2]
