@@ -2,7 +2,7 @@ class Solution:
     def twoSum(self, numbers: list[int], target: int) -> list[int]:
         n=len(numbers)
         def find_other(i,search):
-            l=0
+            l=i+1
             h=n-1
             while l<=h:
                 mid=l+((h-l)//2)
